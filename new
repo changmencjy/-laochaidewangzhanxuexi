@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>柴建昱</title>
+    <style>
+        /* 在这里写 CSS 样式 */
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div style=" background-color: #b8e8fa;
+ border-radius: 25px; width: 130px; height: 130px; display: flex;
+ text-align: center; justify-content: center; align-items: center; padding: 15px; margin: 0 auto;">
+
+        <img src="https://i1.hdslb.com/bfs/face/6657a54047f19e9d361e2c8b3447e3d3725621b8.jpg@240w_240h_1c_1s_!web-avatar-nav.avif" alt="cjy" width="130" height="130" />
+    </div>
+    <!-- 在这里写网页内容 -->
+    <div style=" max-width: 500px; margin: 30px auto; padding: 15px; border-radius: 15px; line-height: 1.7;
+ /* 改成 line-height */ font-size: 16px; text-align: center; /* 加上这行，让文字居中 */
+ background-color: #b8e8fa; ">
+        <h1>这是一个新网页</h1>
+    </div>
+    <div style="
+    background-color: #b8e8fa;
+    border-radius: 15px;
+    height: auto;  /* 改成 auto 让内容撑开高度 */
+    display: flex;
+    flex-direction: column;  /* 加上这个，让子元素纵向排列 */
+    text-align: center;  /* 改成英文冒号 */
+    justify-content: center;
+    padding: 15px;
+">
+        <p>今天是2026年6月22号。</p>
+        <p>尝试学习如何把网站上传到互联网。如果你能看到这段文字说明我应该是成功了，吧。</p>
+
+    </div>
+</body>
+</html>
